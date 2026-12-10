@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ## Requirements
 
-PHP 8.3 or higher
+PHP 8.3, 8.4, 8.5 or 8.6
 
 ## Installation
 
